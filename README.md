@@ -11,10 +11,10 @@
 - **[dux](https://github.com/duxlabs-dev)**: a Wayland desktop shell built with Quickshell and Go ([dux-shell](https://github.com/duxlabs-dev/dux-shell))
   - [dux-player](https://github.com/Conava/dux-player): standalone music player for the shell
   - [dux-plugins](https://github.com/Conava/dux-plugins): plugins for the shell
-  - [dux-cast](https://github.com/Conava/dux-cast): cast helper for dux-player and the cast plugin
+  - [cast-helper](https://github.com/Conava/cast-helper): backend for screen (and music/image/video file) casting for dux-player and the cast plugin or other apps
 - **[BPMNscript](https://github.com/BPMNscript/bpmnscript)**: write executable business processes as text and compile them to BPMN 2.0
 - **[claude-devline](https://github.com/Conava/claude-devline)**: a development-lifecycle plugin for Claude Code
-- **[marlonkranz.com](https://marlonkranz.com)**: my portfolio (Next.js)
+- **[marlonkranz.com](https://marlonkranz.com)**: my portfolio website
 
 ### 🛠️ Tech stack
 
